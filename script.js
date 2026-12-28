@@ -53,7 +53,7 @@ function layar(judul, isi) {
   scrollTo(0, 0);
 }
 function menu() {
-  app.innerHTML = `<div class="apel">❤️</div><h1>Sisitem Pencernaan Manusia</h1>
+  app.innerHTML = `<div class="apel">❤️</div><h1>Sistem Pencernaan Manusia</h1>
   <p>Bantu Bermain Bersama Hati Kak Ria Cantiks!</p>
   <div class="menu">
     <button class="kuning">Kenali Organ</button>
